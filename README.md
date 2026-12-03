@@ -77,12 +77,44 @@ Organizar e interpretar os dados disponíveis, transformando registros em inform
 
 ---
 
-- [Atividade 05 — Tabela Dimensional no Power BI](./05-tabela-dimensional-powerbi/)
+---
+
+### 05 — Tabela Dimensional no Power BI
+
+Projeto desenvolvido com o objetivo de aplicar conceitos de modelagem dimensional e relacionamento entre tabelas no Power BI.
+
+**Problema analisado:**
+
+Organizar dados em tabelas relacionadas e desenvolver visualizações interativas, incluindo a utilização de imagens associadas à tabela dimensional.
+
+**Principais ferramentas:**
+- Power BI
+- Excel
+- CSV
+- Modelagem de dados
+- GitHub
+
+📁 [Acessar atividade](./05-tabela-dimensional-powerbi/)
 
 ---
 
-- [Atividade 06 — Expectativa de Vida e Regressão Linear](./06-expectativa-vida-regressao-linear/)
-  
+### 06 — Expectativa de Vida e Regressão Linear
+
+Projeto de análise de dados envolvendo indicadores de expectativa de vida e o desempenho de estudantes em relação às horas de estudo.
+
+**Problema analisado:**
+
+Explorar dados por meio de dashboards e aplicar regressão linear para investigar a relação entre o tempo dedicado aos estudos e as notas obtidas pelos estudantes.
+
+**Principais ferramentas:**
+- Power BI
+- Excel
+- Google Colab
+- Python
+- Regressão Linear
+- GitHub
+
+📁 [Acessar atividade](./06-expectativa-vida-regressao-linear/)
 
 # 🛠️ Ferramentas utilizadas
 
@@ -113,7 +145,6 @@ O objetivo deste repositório é centralizar as atividades desenvolvidas durante
 
 # 📂 Organização do repositório
 
-```text
 portfolio-atividades/
 │
 ├── 01-apresentacao-pessoal-em-grupo/
@@ -122,4 +153,8 @@ portfolio-atividades/
 │
 ├── 03-analise-matriculas-ensino-superior/
 │
-└── 04-analise-empresas-multimodais/
+├── 04-analise-empresas-multimodais/
+│
+├── 05-tabela-dimensional-powerbi/
+│
+└── 06-expectativa-vida-regressao-linear/
