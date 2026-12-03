@@ -77,6 +77,13 @@ Organizar e interpretar os dados disponíveis, transformando registros em inform
 
 ---
 
+- [Atividade 05 — Tabela Dimensional no Power BI](./05-tabela-dimensional-powerbi/)
+
+---
+
+- [Atividade 06 — Expectativa de Vida e Regressão Linear](./06-expectativa-vida-regressao-linear/)
+  
+
 # 🛠️ Ferramentas utilizadas
 
 Ao longo das atividades foram utilizadas diferentes ferramentas e tecnologias:
