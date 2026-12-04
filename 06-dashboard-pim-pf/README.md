@@ -1,4 +1,4 @@
-# Atividade 06 – Dashboard PIM-PF
+# Atividade 07 – Dashboard PIM-PF
 
 ## Sobre a atividade
 
