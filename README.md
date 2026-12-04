@@ -116,6 +116,13 @@ Explorar dados por meio de dashboards e aplicar regressão linear para investiga
 
 📁 [Acessar atividade](./06-expectativa-vida-regressao-linear/)
 
+---
+
+### 07 – Dashboard PIM-PF
+Dashboard interativo desenvolvido no Power BI com dados da Pesquisa Industrial Mensal – Produção Física (PIM-PF), da Fundação Seade.
+
+[ Acessar atividade 06](./06-dashboard-pim-pf/)
+
 # 🛠️ Ferramentas utilizadas
 
 Ao longo das atividades foram utilizadas diferentes ferramentas e tecnologias:
